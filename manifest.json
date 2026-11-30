@@ -1,0 +1,21 @@
+{
+  "name": "CoBit \u2014 Skills before college",
+  "short_name": "CoBit",
+  "description": "Technology-focused organisation empowering students with real-world skills through hands-on workshops, bootcamps, robotics, and coding.",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1219",
+  "theme_color": "#0F56FE"
+}
